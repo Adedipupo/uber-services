@@ -1,0 +1,15 @@
+### GET RIDERS COORDINATES
+
+GET http://localhost:3002/riders-cordinates
+
+
+### POST RIDERS COORDINATES
+
+POST http://localhost:3002/riders-cordinates
+Content-Type: application/json
+
+{
+    "lat": 12.334,
+    "lng": 14.231,
+    "rider": "dipo"
+}
